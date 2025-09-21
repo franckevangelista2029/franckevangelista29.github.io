@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Terraria Biomes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Press Start 2P', cursive;
+      background: url('Images/Forest_background.png') no-repeat center top;
+      background-size: cover;
+      margin: 0;
+      color: #222;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      padding: 20px;
+      border-bottom: 3px solid #333;
+      background: rgba(49, 140, 88, 0.9);
+      position: relative;
+    }
+
+    nav a {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      color: #FFD700;
+    }
+
+    nav img {
+      position: absolute;
+      left: 10px;
+      height: 50px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .grid-bottom {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 800px;
+      margin: 20px auto 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background-color: rgba(0,0,0,0.6);
+      color: white;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 4px 4px 12px rgba(0,0,0,0.3);
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      background-color: rgba(255,255,255,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .bottom-link {
+      text-align: center;
+      margin: 30px;
+      font-size: 14px;
+      color: #FFD700;
+    }
+
+    .bottom-link a {
+      color: #FFD700;
+      text-decoration: underline;
+    }
+
+    .bottom-link a:hover {
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <img src="Images/Terraria-Logo.png" alt="Terraria Logo">
+    <a href="Index.html">Home</a>
+    <a href="Author.html">About the Author</a>
+    <a href="Bosses.html">Bosses</a>
+    <a href="Biomes.html">Biomes</a>
+    <a href="Mods.html">Mods</a>
+  </nav>
+
+  <div class="grid">
+    <div class="card">
+      <img src="Images/forest-biome.png" alt="Forest">
+      <h2>Forest</h2>
+      <p>Forests are the most common surface biomes, and are where the player usually spawns upon starting a new world. Green grass grows across the dirt, which can spawn Mushrooms, Dayblooms, and trees. Forests appear whenever no other biome is valid.</p>
+    </div>
+    <div class="card">
+      <img src="Images/desert-biome.png" alt="Desert">
+      <h2>Desert</h2>
+      <p>Deserts are large expanses of Sand. Their vegetation is comparatively sparse, consisting solely of Cacti. Multiple Deserts can generate, and there will always be at least one Underground Desert.</p>
+    </div>
+    <div class="card">
+      <img src="Images/jungle-biome.png" alt="Jungle">
+      <h2>Jungle</h2>
+      <p>The Jungle is composed of Jungle grass, vines, Mud, Bamboo and Mahogany trees. The sky appears a vibrant green color. Mahogany trees regrow automatically without the need to plant Acorns. Relative to the horizontal center of the world, the Jungle is always located on the opposite side of the Snow biome and the Dungeon,[1] and the same side as the Underground Desert.</p>
+    </div>
+  </div>
+
+  <div class="grid-bottom">
+    <div class="card">
+      <img src="Images/corruption-biome.png" alt="Corruption">
+      <h2>Corruption</h2>
+      <p>A world will always generate with an evil biome – either Crimson or Corruption, but never both (unless in drunk worlds). There is a 1/2 (50%) chance of either of the evil biomes generating,  although it can be selected manually upon world creation ( provided the Wall of Flesh has been defeated in a separate world before). The evil biomes are hazardous biomes with mostly analogous contents: The Corruption follows a rotten theme and features vertical chasms, Shadow Orbs, and Demon Altars.</p>
+    </div>
+    <div class="card">
+      <img src="Images/crimson-biome.png" alt="Crimson">
+      <h2>Crimson</h2>
+      <p>A world will always generate with an evil biome – either Crimson or Corruption, but never both (unless in drunk worlds). There is a 1/2 (50%) chance of either of the evil biomes generating,  although it can be selected manually upon world creation ( provided the Wall of Flesh has been defeated in a separate world before). The evil biomes are hazardous biomes with mostly analogous contents: The Crimson follows a gory theme and features angled passages, Crimson Hearts, and Crimson Altars.</p>
+    </div>
+  </div>
+
+  <div class="bottom-link">
+    Learn more about Terraria biomes on the <a href="https://terraria.fandom.com/wiki/Biomes" target="_blank">Terraria Wiki</a>.
+  </div>
+
+</body>
+</html>
